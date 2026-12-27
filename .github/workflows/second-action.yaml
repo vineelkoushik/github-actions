@@ -1,0 +1,15 @@
+name: second-action
+on: push
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+      -name: Vineel
+      run: echo "Welcome Vineel"
+      -name: Pranavi
+      run: echo "Welcome Pranavi"
+  job2:
+    runs-on: ubuntu-latest
+    steps:
+      -name: Koushik
+      run: echo "Welcome Koushik Broo"
