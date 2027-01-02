@@ -6,9 +6,7 @@ jobs:
     steps:
       - name: get-repo-code
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
       - name: validate-html-code
         run: test -f index.html
       - name: validate-js-code
-        run: test -f script.js
+        run: node --check script.js
